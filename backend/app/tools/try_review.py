@@ -18,6 +18,8 @@ Examples (from ``backend/``, with the venv active):
     python -m app.tools.try_review --api http://127.0.0.1:8000
 """
 
+"""Test"""
+
 from __future__ import annotations
 
 import argparse
