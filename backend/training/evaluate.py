@@ -83,8 +83,7 @@ def generate_scores(rows: list[dict]) -> dict:
 
     reviewer = get_reviewer()
     reviewer.load()
-    # Score the first-pass adapter output against the short human labels.
-    settings = GenerationSettings(clarify=False)
+    settings = GenerationSettings()
     pairs: list[tuple[str, str]] = []
     for index, row in enumerate(rows, start=1):
         patch = row.get("patch") or ""
